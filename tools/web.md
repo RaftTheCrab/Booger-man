@@ -13,7 +13,6 @@ Package manager: follow the lockfile (`package-lock.json` -> npm, `pnpm-lock.yam
 
 ## Commands
 `npm install` · `npm run dev` · `npm run build` · `npm run lint` · `npm test`
-Vite for cloud previews: `server: { host: true, allowedHosts: true }` in `vite.config.ts`.
 Static page quick look: `npx serve .` or open `index.html` directly.
 
 ## Rules that prevent bugs

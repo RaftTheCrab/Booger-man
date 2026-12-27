@@ -17,7 +17,6 @@ Run: `python3 main.py` · `python3 -m package.module` · `uv run python main.py`
 Deps: `uv sync` · `uv add <pkg>` · `pip install -r requirements.txt` · `pip list`
 Lint + format: `ruff check .` · `ruff format .` · types: `mypy .` or `pyright`
 Tests: `pytest -q` · one test: `pytest tests/test_x.py::test_name -q` · `python3 -m unittest`
-Debug: `python3 -m pdb main.py` -> `n`, `s`, `c`, `p var`, `q`; or `breakpoint()` in code.
 Quick check of a snippet: `python3 -c "import json; print(json.loads('[1]'))"`
 
 ## Rules that prevent bugs

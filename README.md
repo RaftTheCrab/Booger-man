@@ -152,7 +152,7 @@ git clone https://github.com/RaftTheCrab/Booger-man.git ~/.claude/skills/boogerm
 
 Any skills directory your agent scans for `SKILL.md` works the same way.
 
-As a single prompt (agents that cannot read files or load skills): paste `dist/boogerman.md` into the system prompt or custom instructions. It inlines SKILL.md, the dialect, the slang decoder and all 32 cards: 3447 lines, 211.4 KB, roughly 54k tokens at 4 chars per token. Same rules, already loaded.
+As a single prompt (agents that cannot read files or load skills): paste `dist/boogerman.md` into the system prompt or custom instructions. It inlines SKILL.md, the dialect, the slang decoder and all 32 cards: 3445 lines, 211.2 KB, roughly 54k tokens at 4 chars per token. Same rules, already loaded.
 
 Then just talk. "c leak fix". "site looks mid". "android build dead after gradle bump". "git messed up, fix". Say "talk normal" to leave caveman mode.
 
