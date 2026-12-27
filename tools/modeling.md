@@ -47,7 +47,7 @@ Useful: `union() difference() intersection() hull() minkowski() translate() rota
 - Render check: camera + light or world, low samples, `bpy.ops.render.render(write_still=True)` -> PNG. Look at it.
 - Boolean cutters: keep the objects, apply the modifier, delete cutters after.
 
-## Validate before saying done
+## Done means
 1. Dimensions: print/echo the bounding box, compare to the spec numbers (mm).
 2. Manifold: OpenSCAD CGAL exports are manifold; for Blender meshes run `mesh.validate(verbose=True)` and check non-manifold edges (bmesh `edge.is_manifold`), fix before export.
 3. Render a preview PNG and inspect it visually.
